@@ -25,7 +25,3 @@
 | [xws-message-api](https://github.com/NeXt-Warning-System/documentation/tree/master/xws-message-api) | Message sending       | Not started | The API that triggers the sending of a message. This can include information collated during the xws-message-web input |
 | [xws-core-engine](https://github.com/NeXt-Warning-System/documentation/tree/master/xws-core-engine) | Core engine           | Not started | This is the code that links the Message to the TargetArea(s) to the Location to the Contact to calculate who should receive the message |
 | [xws-edw-api](https://github.com/NeXt-Warning-System/documentation/tree/master/xws-edw-api)         | TBC                   | TBC         | Providing a link between the core XWS application and the contacts provided by the telephony providers under our opt-in warning service Extended Direct Warnings (EDW) | 
-
-### Contact
-
-For more information contact the team via [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk)
