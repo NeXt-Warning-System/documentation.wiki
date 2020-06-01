@@ -1,4 +1,6 @@
-# [Home](/Home.md)
+# [Home](https://github.com/NeXt-Warning-System/documentation/wiki)
+
 ## Data
-[Standards](Data-standards.md)
-[Sources](Data-sources.md)
+### [Standards](https://github.com/NeXt-Warning-System/documentation/wiki/Data-standards)
+### [Sources](https://github.com/NeXt-Warning-System/documentation/wiki/Data-sources)
+
