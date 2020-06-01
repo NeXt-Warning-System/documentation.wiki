@@ -1,5 +1,3 @@
-# XWS Dictionary
-
 1. [Terminology](#terminology)
 2. [Data standards](#datastandards)
 3. [Data sources](#datasources)
