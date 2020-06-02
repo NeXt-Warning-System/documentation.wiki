@@ -2,7 +2,7 @@
 
 ## Vision
 
-> We will deliver a world leading warning service that will save lives and protect livelihoods; by providing accurate and relevant information to users who need it, when they need it, in ways they want it – so they can take the right action.
+> We will deliver a warning service that will save lives and protect livelihoods; by providing accurate and relevant information to users who need it, when they need it, in ways they want it – so they can take the right action.
 
 ## Delivery strategy
 
