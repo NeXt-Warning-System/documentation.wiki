@@ -9,11 +9,11 @@
 * XWS will be designed to be hazard agnostic
 * XWS will be designed to be organisation agnostic
 * XWS will be designed so that it can be deployed independently by other parties
-* XWS will be designed to allow for realtime deployment without downtime
+* XWS will be designed to allow for real-time deployment without downtime
 * XWS will be designed to allow for configuration via a Admin UI for some key elements
 * XWS will be designed to scale automatically to adapt to increased usage
 * Any code created will be shared openly on GitHub
-* Code will be documented to provide clear guidance on how to to use it
+* Code will be documented to provide clear guidance on how to use it
 
 ## Alpha development areas <a name="alpha"></a>
 
